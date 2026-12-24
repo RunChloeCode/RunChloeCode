@@ -28,5 +28,5 @@ What it is, what has been measured, and how the measurements are made:
 ## Follow
 
 - X: <https://x.com/RunChloeCode>
-- Hugging Face: <https://huggingface.co/RunChloeCode>
+- Hugging Face: <https://huggingface.co/RunChloeCode> · Space: <https://huggingface.co/spaces/RunChloeCode/chloe-code>
 - Support: <https://buymeacoffee.com/chloecode>
