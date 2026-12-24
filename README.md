@@ -23,6 +23,8 @@ What it is, what has been measured, and how the measurements are made:
 - How every number is produced: [docs/measurement.md](https://github.com/RunChloeCode/chloe-code/blob/main/docs/measurement.md)
 - Questions: [docs/faq.md](https://github.com/RunChloeCode/chloe-code/blob/main/docs/faq.md)
 
+**To help fund this project:** [buymeacoffee.com/chloecode](https://buymeacoffee.com/chloecode)
+
 ## Follow
 
 - X: <https://x.com/RunChloeCode>
